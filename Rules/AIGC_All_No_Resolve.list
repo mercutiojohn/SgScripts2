@@ -1,8 +1,8 @@
 # NAME: 深巷有喵的「AIGC」规则
 # AUTHOR: Rabbit-Spec
 # REPO: https://github.com/Rabbit-Spec/Surge
-# UPDATED: 2026.12.29 04:05:52
-# TOTAL: 578
+# UPDATED: 2026.12.30 04:07:05
+# TOTAL: 580
 
 # ======= 上游同步规则 ========
 DOMAIN,ai-gateway.vercel.sh
@@ -165,6 +165,7 @@ DOMAIN,speech.microsoft.com
 DOMAIN,static-oiioii-sg.hogiai.cn
 DOMAIN,static.aiquickdraw.com
 DOMAIN,static.cloudflareinsights.com
+DOMAIN,stitch.googleapis.com
 DOMAIN,storage.googleapis.com
 DOMAIN,sydney.bing.com
 DOMAIN,tempfile.aiquickdraw.com
@@ -523,6 +524,7 @@ DOMAIN-SUFFIX,stability.ai
 DOMAIN-SUFFIX,stableaudio.com
 DOMAIN-SUFFIX,starling.zijieapi.com
 DOMAIN-SUFFIX,statsigapi.net
+DOMAIN-SUFFIX,stitch.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,suno.ai
